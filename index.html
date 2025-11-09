@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simple² — Tech Help & Tutoring | Home</title>
+  <meta name="description" content="Simple²: fast, friendly tech help and one-on-one tutoring.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="bg-orb orb-a"></div>
+  <div class="bg-orb orb-b"></div>
+
+  <nav class="navbar" role="navigation" aria-label="Primary">
+    <div class="container">
+      <a class="brand" href="index.html" aria-label="Simple² Home">
+        <span class="logo" aria-hidden="true"></span> Simple²
+      </a>
+      <ul class="nav">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="menu.html">Menu & Pricing</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="site-header" role="banner">
+    <div class="site-title-wrap">
+      <h1 class="site-title">Simple² — Derek Goodwin</h1>
+      <p class="site-subtitle">Fast, friendly tech help for students, seniors, and small teams.</p>
+    </div>
+  </header>
+
+  <main id="main" class="container" role="main">
+    <section class="section">
+      <h2>Welcome</h2>
+      <p class="lead">
+        I keep tech simple: quick fixes, one‑on‑one lessons, and clean setups that just work. Plain‑English tips, zero stress.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Highlights</h2>
+      <div class="grid" role="list">
+        <article class="card" role="listitem">
+          <img src="images/library-aisle.png" alt="Library aisle with rows of books">
+          <h3>Quick Fixes</h3>
+          <p>Speed boosts, virus checks, cleanup, and storage help — most solved in under an hour.</p>
+        </article>
+        <article class="card" role="listitem">
+          <img src="images/laptop-close.jpg" alt="Close-up of a laptop on a desk">
+          <h3>1:1 Tutoring</h3>
+          <p>HTML/CSS basics, Windows tips, networking fundamentals — explained step by step.</p>
+        </article>
+        <article class="card" role="listitem">
+          <img src="images/mouse-hand.jpg" alt="Hand using a mouse next to a laptop">
+          <h3>Setups that Stick</h3>
+          <p>New device setup, sync across phone & laptop, simple backup plans you’ll actually use.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container">
+      <p>© <span id="year"></span> Simple² — Built for ITC2400 Signature Assignment.</p>
+      <p class="muted">Images: royalty‑free photos as supplied by user.</p>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

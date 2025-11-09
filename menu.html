@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simple² — Tech Help & Tutoring | Menu & Pricing</title>
+  <meta name="description" content="Clear services and simple pricing.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="bg-orb orb-a"></div>
+  <div class="bg-orb orb-b"></div>
+
+  <nav class="navbar" role="navigation" aria-label="Primary">
+    <div class="container">
+      <a class="brand" href="index.html" aria-label="Simple² Home">
+        <span class="logo" aria-hidden="true"></span> Simple²
+      </a>
+      <ul class="nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" aria-current="page">Menu & Pricing</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="site-header" role="banner" style="background:
+    linear-gradient(180deg, rgba(3,7,18,.2), rgba(3,7,18,.7)),
+    url('images/laptop-close.jpg') center/cover no-repeat;">
+    <div class="site-title-wrap">
+      <h1 class="site-title">Menu & Pricing</h1>
+      <p class="site-subtitle">Clear services, simple pricing — no surprises.</p>
+    </div>
+  </header>
+
+  <main id="main" class="container" role="main">
+    <section class="section">
+      <h2>Featured Offerings</h2>
+      <p class="lead">Swap these with your real services to match your wireframe.</p>
+      <div class="table-wrap" role="region" aria-label="Pricing Table">
+        <table class="menu-table">
+          <thead>
+            <tr>
+              <th scope="col">Item</th>
+              <th scope="col">Description</th>
+              <th scope="col" style="text-align:right;">Price</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Student Tune-Up</td>
+              <td>30-minute cleanup, virus scan, storage check, and start-up speed boost.</td>
+              <td class="price">$35</td>
+            </tr>
+            <tr>
+              <td>One-on-One Tutoring</td>
+              <td>60 minutes: HTML/CSS basics, Windows tips, or networking intro — step-by-step.</td>
+              <td class="price">$45</td>
+            </tr>
+            <tr>
+              <td>Setup & Sync</td>
+              <td>New device setup, accounts, email, and simple backup plan.</td>
+              <td class="price">$60</td>
+            </tr>
+            <tr>
+              <td>Home Wi‑Fi Help</td>
+              <td>Router placement, password reset, guest network, quick speed & security check.</td>
+              <td class="price">$55</td>
+            </tr>
+            <tr>
+              <td>Small Team Starter</td>
+              <td>3 devices set up for a tiny office or club; basic cloud sharing and backup.</td>
+              <td class="price">$129</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container">
+      <p>© <span id="year"></span> Simple² — Built for ITC2400 Signature Assignment.</p>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
